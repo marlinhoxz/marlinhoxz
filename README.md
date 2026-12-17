@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=Marlon%20Lima&fontSize=60&fontColor=ffffff&fontAlignY=55&desc=Desenvolvedor%20Full%20Stack%20J%C3%BAnior&descAlignY=75&descSize=18&descColor=8b949e" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=Marlon%20Lima&fontSize=60&fontColor=ffffff&fontAlignY=55&desc=Desenvolvedor%20Full%20Stack&descAlignY=75&descSize=18&descColor=8b949e" width="100%" alt="banner" />
 
 <br/>
 
@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Fala! Sou o Marlon, desenvolvedor **Full Stack Júnior**, do Rio de Janeiro.
+Fala! Sou o Marlon, desenvolvedor **Full Stack**, do Rio de Janeiro.
 
 Construo aplicações web de ponta a ponta: APIs REST com **Node.js e TypeScript**, bancos de dados relacionais (**SQLite e PostgreSQL**) e interfaces modernas com **React e Next.js**. Já construí servidor HTTP e roteador próprios, sem frameworks, e publiquei aplicação full stack em produção na Vercel.
 
