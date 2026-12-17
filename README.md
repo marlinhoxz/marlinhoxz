@@ -51,9 +51,11 @@ Foco em código limpo, tipagem forte, interfaces responsivas e acessíveis — e
 ## Contribuições
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=marlinhoxz&theme=tokyonight&locale=pt_BR&hide_border=true&background=0D1117" alt="GitHub Streak Stats" />
+  <img src="https://ghchart.rshah.org/2f81f7/marlinhoxz" alt="Gráfico de contribuições de marlinhoxz" width="100%" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marlinhoxz&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=marlinhoxz&theme=tokyonight&locale=pt_BR&hide_border=true&background=0D1117" alt="Sequência de contribuições de marlinhoxz" />
 </div>
